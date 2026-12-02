@@ -1,5 +1,5 @@
-#ifndef RUN_H
-#define RUN_H
+#ifndef TRAFFLIGHT_H
+#define TRAFFLIGHT_H
 
 int run(int argc, char *argv[]);
 
